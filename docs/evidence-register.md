@@ -12,11 +12,13 @@
 **Nota de publicación (19 dic 2026):** las capturas y el video de evidencia se conservan localmente y no se publican en el repositorio por privacidad (contienen notificaciones personales y pantalla bloqueada). En el repo solo va la evidencia textual de automatización.
 
 ## Evidencia pública (evidence-public/, 19 dic 2026)
-Recortes deterministas (PIL) de las capturas/video de la QA, verificados visualmente, sin datos privados. Son las únicas imágenes publicadas en el repositorio; los originales completos quedan locales en evidence/ (privados, no se suben).
+Pantallas COMPLETAS (720×1600) de las capturas/video de la QA, verificadas visualmente. Criterio de la QA: se ven hora, WiFi y la foto de fondo de la pantalla bloqueada (aprobada por ella) porque sirven de evidencia; solo se tapan con franjas sólidas las notificaciones ajenas a la prueba. Los originales sin tapar quedan locales en evidence/ (privados, no se suben). Las imágenes se suben al repo manualmente (el conector solo admite texto).
 | Archivo | Caso | Descripción |
 |---|---|---|
-| evidence-public/TC01-app-en-vivo.png | TC-01 | Solo contenido de la app En Vivo, sin barra de estado ni banner |
-| evidence-public/TC05-control-multimedia-panel.png | TC-05 | Solo tarjeta de control multimedia del panel, sin WiFi/notificaciones |
-| evidence-public/TC03-control-multimedia-bloqueo.png | TC-03 | Solo tarjeta multimedia en bloqueo, sin foto de fondo |
-| evidence-public/TC04-regreso-a-la-app-video.png | TC-04 | Fotograma del video al regresar a la app ("Let's Get Loud"), solo contenido de la app |
-Excluido del video: fotogramas de Shorts y pantalla de inicio con fotos familiares; no se publican.
+| evidence-public/TC01-app-en-vivo.png | TC-01 | Pantalla completa, app En Vivo 7:32 a.m. |
+| evidence-public/TC03-control-multimedia-bloqueo.png | TC-03 | Pantalla bloqueada completa 07:36, foto de fondo aprobada por la QA, control multimedia visible |
+| evidence-public/TC05-control-multimedia-panel.png | TC-05 | Panel completo 15 dic 7:37; franjas sobre notificación personal y clima; WiFi/hora/tarjeta multimedia visibles |
+| evidence-public/TC05-control-multimedia-panel-2.png | TC-05 | Panel completo, segunda captura; franjas sobre notificaciones de clima |
+| evidence-public/TC04-shorts-durante-radio-video.png | TC-04 | Fotograma del video: YouTube Shorts mientras la radio sonaba, 7:45 a.m. |
+| evidence-public/TC04-regreso-a-la-app-video.png | TC-04 | Fotograma del video al regresar a la app ("Let's Get Loud"), pantalla completa |
+Excluido del video: fotogramas de pantalla de inicio con fotos familiares; no se publican.
