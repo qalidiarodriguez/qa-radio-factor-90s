@@ -1,0 +1,4 @@
+# Automation Strategy (Fase 3)
+Playwright (TypeScript), viewport móvil, locators por rol/texto (`getByRole('button',{name:/play|pause/i})`), assertions explícitas, screenshot por test, reporte JSON+HTML, trace en fallo.
+Estado real del audio: se lee `document.querySelector('audio')` (`paused`, `currentTime`, `readyState`, `error`); nunca se infiere del texto del botón. HARNESS-01 demostró esa verificación en página local.
+Limitaciones: (1) la URL de AI Studio exige login Google (302, evidencia en evidence/auto-bloqueo-login-302.txt) y el Chromium del entorno no salió por proxy (`ERR_TUNNEL_CONNECTION_FAILED`): AUTO-01..05 BLOCKED el 19 dic 2026. (2) Segundo plano/bloqueo/foco entre apps son del SO: no automatizables con Playwright, quedan manuales en dispositivo físico. (3) Si la app se publica en dominio propio sin login, la suite corre tal cual con `RADIO_URL=<url> npm test`.

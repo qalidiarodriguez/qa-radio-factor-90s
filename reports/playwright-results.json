@@ -1,0 +1,570 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/home/hatch/workspace/qa-radio-factor-90s/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/home/hatch/workspace/qa-radio-factor-90s/playwright.config.ts",
+    "rootDir": "/home/hatch/workspace/qa-radio-factor-90s/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/hatch/workspace/qa-radio-factor-90s/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "chromium-mobile",
+        "name": "chromium-mobile",
+        "testDir": "/home/hatch/workspace/qa-radio-factor-90s/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/hatch/workspace/qa-radio-factor-90s/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "name": "chromium-mobile",
+        "testDir": "/home/hatch/workspace/qa-radio-factor-90s/tests",
+        "snapshotDir": "/home/hatch/workspace/qa-radio-factor-90s/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 90000,
+        "use": {
+          "baseURL": "https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "screenshot": "on",
+          "trace": "retain-on-failure",
+          "launchOptions": {
+            "executablePath": "/home/hatch/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome",
+            "proxy": {
+              "server": "http://hatch-egress-proxy:3128",
+              "username": "hatch-runtime",
+              "password": "d5cc54ee9dca4d01b6184027c2eaa8e9"
+            },
+            "args": [
+              "--autoplay-policy=no-user-gesture-required"
+            ]
+          },
+          "userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Mobile Safari/537.36",
+          "deviceScaleFactor": 2.625,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 412,
+            "height": 915
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium-mobile"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/playwright-results.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/html",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "harness/audio-harness.spec.ts",
+      "file": "harness/audio-harness.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "HARNESS-01 verifica paused/currentTime reales",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-mobile",
+              "projectName": "chromium-mobile",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 31855,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-19T17:35:39.024Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/harness-audio-harness-HARN-3c293-a-paused-currentTime-reales-chromium-mobile/test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "09c5d793ba2db3408086-9a277e587c2ab30c881d",
+          "file": "harness/audio-harness.spec.ts",
+          "line": 11,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "radio-factor.spec.ts",
+      "file": "radio-factor.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Radio Factor 90s — web",
+          "file": "radio-factor.spec.ts",
+          "line": 25,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AUTO-01 carga la aplicación sin muro de login",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-mobile",
+                  "projectName": "chromium-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 1953,
+                      "error": {
+                        "message": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n",
+                        "stack": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n\n    at gotoApp (/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:12:31)\n    at /home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:27:28",
+                        "location": {
+                          "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                          "column": 31,
+                          "line": 12
+                        },
+                        "snippet": "  10 |\n  11 | async function gotoApp(page: Page) {\n> 12 |   const response = await page.goto('', { waitUntil: 'domcontentloaded' });\n     |                               ^\n  13 |   return response;\n  14 | }\n  15 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                            "column": 31,
+                            "line": 12
+                          },
+                          "message": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n  10 |\n  11 | async function gotoApp(page: Page) {\n> 12 |   const response = await page.goto('', { waitUntil: 'domcontentloaded' });\n     |                               ^\n  13 |   return response;\n  14 | }\n  15 |\n    at gotoApp (/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:12:31)\n    at /home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:27:28"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-19T17:35:38.993Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--bcf02-plicación-sin-muro-de-login-chromium-mobile/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--bcf02-plicación-sin-muro-de-login-chromium-mobile/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--bcf02-plicación-sin-muro-de-login-chromium-mobile/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                        "column": 31,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "325e11e76119436c0c05-34219bfbba1930cab25d",
+              "file": "radio-factor.spec.ts",
+              "line": 26,
+              "column": 3
+            },
+            {
+              "title": "AUTO-02 reproductor disponible con botón PLAY/PAUSE",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-mobile",
+                  "projectName": "chromium-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 3197,
+                      "error": {
+                        "message": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n",
+                        "stack": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n\n    at gotoApp (/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:12:31)\n    at /home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:37:11",
+                        "location": {
+                          "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                          "column": 31,
+                          "line": 12
+                        },
+                        "snippet": "  10 |\n  11 | async function gotoApp(page: Page) {\n> 12 |   const response = await page.goto('', { waitUntil: 'domcontentloaded' });\n     |                               ^\n  13 |   return response;\n  14 | }\n  15 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                            "column": 31,
+                            "line": 12
+                          },
+                          "message": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n  10 |\n  11 | async function gotoApp(page: Page) {\n> 12 |   const response = await page.goto('', { waitUntil: 'domcontentloaded' });\n     |                               ^\n  13 |   return response;\n  14 | }\n  15 |\n    at gotoApp (/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:12:31)\n    at /home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:37:11"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-19T17:35:44.885Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--95613-onible-con-botón-PLAY-PAUSE-chromium-mobile/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--95613-onible-con-botón-PLAY-PAUSE-chromium-mobile/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--95613-onible-con-botón-PLAY-PAUSE-chromium-mobile/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                        "column": 31,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "325e11e76119436c0c05-4ffd1c65600d64665f03",
+              "file": "radio-factor.spec.ts",
+              "line": 36,
+              "column": 3
+            },
+            {
+              "title": "AUTO-03 play inicia el elemento audio (estado real)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-mobile",
+                  "projectName": "chromium-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 5224,
+                      "error": {
+                        "message": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n",
+                        "stack": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n\n    at gotoApp (/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:12:31)\n    at /home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:44:11",
+                        "location": {
+                          "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                          "column": 31,
+                          "line": 12
+                        },
+                        "snippet": "  10 |\n  11 | async function gotoApp(page: Page) {\n> 12 |   const response = await page.goto('', { waitUntil: 'domcontentloaded' });\n     |                               ^\n  13 |   return response;\n  14 | }\n  15 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                            "column": 31,
+                            "line": 12
+                          },
+                          "message": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n  10 |\n  11 | async function gotoApp(page: Page) {\n> 12 |   const response = await page.goto('', { waitUntil: 'domcontentloaded' });\n     |                               ^\n  13 |   return response;\n  14 | }\n  15 |\n    at gotoApp (/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:12:31)\n    at /home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:44:11"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-19T17:35:52.294Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--bbca3-elemento-audio-estado-real--chromium-mobile/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--bbca3-elemento-audio-estado-real--chromium-mobile/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--bbca3-elemento-audio-estado-real--chromium-mobile/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                        "column": 31,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "325e11e76119436c0c05-afe830f673e7cc9b75f8",
+              "file": "radio-factor.spec.ts",
+              "line": 43,
+              "column": 3
+            },
+            {
+              "title": "AUTO-04 pausa detiene el elemento audio (estado real)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-mobile",
+                  "projectName": "chromium-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 2772,
+                      "error": {
+                        "message": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n",
+                        "stack": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n\n    at gotoApp (/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:12:31)\n    at /home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:55:11",
+                        "location": {
+                          "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                          "column": 31,
+                          "line": 12
+                        },
+                        "snippet": "  10 |\n  11 | async function gotoApp(page: Page) {\n> 12 |   const response = await page.goto('', { waitUntil: 'domcontentloaded' });\n     |                               ^\n  13 |   return response;\n  14 | }\n  15 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                            "column": 31,
+                            "line": 12
+                          },
+                          "message": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n  10 |\n  11 | async function gotoApp(page: Page) {\n> 12 |   const response = await page.goto('', { waitUntil: 'domcontentloaded' });\n     |                               ^\n  13 |   return response;\n  14 | }\n  15 |\n    at gotoApp (/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:12:31)\n    at /home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:55:11"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-19T17:36:02.216Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--f263e-elemento-audio-estado-real--chromium-mobile/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--f263e-elemento-audio-estado-real--chromium-mobile/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--f263e-elemento-audio-estado-real--chromium-mobile/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                        "column": 31,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "325e11e76119436c0c05-411d114a85008aada3ae",
+              "file": "radio-factor.spec.ts",
+              "line": 54,
+              "column": 3
+            },
+            {
+              "title": "AUTO-05 sin errores visibles ni errores de consola críticos",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-mobile",
+                  "projectName": "chromium-mobile",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 1896,
+                      "error": {
+                        "message": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n",
+                        "stack": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n\n    at gotoApp (/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:12:31)\n    at /home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:70:11",
+                        "location": {
+                          "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                          "column": 31,
+                          "line": 12
+                        },
+                        "snippet": "  10 |\n  11 | async function gotoApp(page: Page) {\n> 12 |   const response = await page.goto('', { waitUntil: 'domcontentloaded' });\n     |                               ^\n  13 |   return response;\n  14 | }\n  15 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                            "column": 31,
+                            "line": 12
+                          },
+                          "message": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\nCall log:\n\u001b[2m  - navigating to \"https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n  10 |\n  11 | async function gotoApp(page: Page) {\n> 12 |   const response = await page.goto('', { waitUntil: 'domcontentloaded' });\n     |                               ^\n  13 |   return response;\n  14 | }\n  15 |\n    at gotoApp (/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:12:31)\n    at /home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts:70:11"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-19T17:36:09.211Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--de891-errores-de-consola-críticos-chromium-mobile/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--de891-errores-de-consola-críticos-chromium-mobile/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/hatch/workspace/qa-radio-factor-90s/test-results/radio-factor-Radio-Factor--de891-errores-de-consola-críticos-chromium-mobile/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/hatch/workspace/qa-radio-factor-90s/tests/radio-factor.spec.ts",
+                        "column": 31,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "325e11e76119436c0c05-e493e32610efde42c54e",
+              "file": "radio-factor.spec.ts",
+              "line": 67,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-19T17:35:37.518Z",
+    "duration": 34901.709,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 5,
+    "flaky": 0
+  }
+}

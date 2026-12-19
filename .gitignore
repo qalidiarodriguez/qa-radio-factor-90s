@@ -1,0 +1,6 @@
+node_modules/
+test-results/
+reports/html/
+evidence/*.png
+evidence/*.mp4
+*.muse-github-snapshot-sync.json

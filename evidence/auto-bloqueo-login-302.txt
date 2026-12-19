@@ -1,0 +1,5 @@
+Fecha: 2026-12-19T17:36:14+00:00
+curl -sI https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7
+HTTP/1.1 200 Connection Established
+HTTP/1.1 302 Found
+Location: https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7&followup=https://aistudio.google.com/apps/2206abb0-11af-4a09-bc1a-1fbba05aaaf7&ltmpl=aistudio
