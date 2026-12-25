@@ -7,6 +7,7 @@
 | evidence/TC01-TC04-TC05-grabacion-15dic-0745.mp4 | TC-01/04/05 | Grabación: radio, cortina con control, Shorts, regreso | Video QA |
 | evidence/auto-bloqueo-login-302.txt | AUTO-01 | curl: 302 a accounts.google.com | Automatización |
 | reports/playwright-results.json, reports/html/ | AUTO/HARNESS | Reporte de ejecución 19 dic 2026 | Playwright |
+| evidence/IPHONE-20261225-video-2.mp4 / -3.mp4 / -4.mp4 | IPHONE-01 | Grabaciones de pantalla iPhone 16 (Chrome), 25 dic 2026; un primer video sin abrir el enlace quedó excluido por indicación de quien probó | Video (Vic) |
 **Pendiente:** evidencia específica TC-02; modelo/versión Android del teléfono QA; capturas AUTO (bloqueadas por login/red); evidencia en Xiaomi del desarrollador.
 
 **Nota de publicación (19 dic 2026):** las capturas y el video de evidencia se conservan localmente y no se publican en el repositorio por privacidad (contienen notificaciones personales y pantalla bloqueada). En el repo solo va la evidencia textual de automatización.

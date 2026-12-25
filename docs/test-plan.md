@@ -10,8 +10,8 @@ Evaluar si la radio sigue sonando mientras el usuario usa el teléfono (segundo 
 - Referencia del desarrollador: Xiaomi 14T Pro, Android 16 (reporte verbal, sin evidencia propia).
 - Automatización: Playwright + Chromium headless, viewport móvil 412×915, 19 dic 2026.
 ## Estrategia
-Exploratorio manual para comportamiento del SO; automatización solo para UI/estado web verificable. Estados: NOT RUN / PASS / FAIL / BLOCKED / NEEDS REVIEW. Sin criterio de aceptación explícito no se marca PASS/FAIL: se usa NEEDS REVIEW.
+Exploratorio manual para comportamiento del SO; automatización solo para UI/estado web verificable. Estados: NOT RUN / PASS / FAIL / BLOCKED / NEEDS REVIEW. Criterio de aceptación (reportado por el desarrollador en las capturas que compartió la QA, 19 dic 2026): la radio debe seguir sonando en segundo plano y con la pantalla apagada, no detenerse al abrir videos de Facebook/YouTube/TikTok, y mostrar un indicador/controles tipo Spotify. Contra ese criterio se marca PASS/FAIL; NEEDS REVIEW solo cuando el comportamiento no está cubierto por lo que él reportó.
 ## Riesgos
 Muro de login de Google en la URL de AI Studio; diferencias de gestión de batería/foco de audio entre fabricantes Android; stream en vivo variable (la canción cambia, no es oráculo estable).
 
-- Prueba adicional planificada (19 dic 2026): la QA probará también en un iPhone (comparación iOS vs Android), para comparar comportamiento iOS vs Android. Resultado: pendiente de ejecución.
+- Prueba adicional planificada (19 dic 2026): la QA probará también en un iPhone (comparación iOS vs Android), para comparar comportamiento iOS vs Android. Resultado: ejecutada el 25 dic 2026 en iPhone 16 (Chrome) por Vic; ver docs/iphone-test-2026-12-25.md.
