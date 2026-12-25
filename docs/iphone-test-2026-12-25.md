@@ -14,5 +14,5 @@
 
 ## Comparación con Android (TC-01..TC-05, 15 dic 2026)
 - Segundo plano y control multimedia: funciona en ambos (Android: panel de notificaciones y pantalla bloqueada; iPhone: Centro de control).
-- YouTube: en ambos la radio se detiene al interactuar con un video de YouTube y no reanuda sola.
+- YouTube: en ambos la radio se corta al ver un video de YouTube y no reanuda sola; en Android tarda un poco en cortarse, en iPhone se detuvo al abrir el video.
 - Contra el criterio reportado por el desarrollador: **PASS** en segundo plano y controles; **FAIL** en YouTube, porque la radio se detiene y no reanuda sola, igual que en Android.

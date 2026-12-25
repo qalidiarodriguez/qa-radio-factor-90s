@@ -43,7 +43,7 @@ I planned and documented the testing process, designed test scenarios, executed 
 | Audio behavior during another app's playback | FAIL* | FAIL* |
 | WhatsApp audio interruption | NEEDS REVIEW | — |
 
-\* When a YouTube video was played, the radio stopped and did not resume automatically after the video was paused. This behavior was observed on both tested devices.
+\* When a YouTube video was played, the radio stopped and did not resume automatically. On Android it took a little while to cut out; on iPhone it stopped when the video opened.
 
 Android note: The WhatsApp audio scenario needs further review because the available evidence was not sufficient to confirm the expected behavior.
 

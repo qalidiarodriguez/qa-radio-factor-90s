@@ -86,7 +86,7 @@ Los resultados permitieron identificar:
 
 - La reproducción en segundo plano funciona en los dispositivos evaluados.
 - Los controles multimedia del sistema operativo están disponibles.
-- La reproducción se interrumpe al interactuar con videos de YouTube y no se reanuda automáticamente.
+- La reproducción se corta al ver videos de YouTube y no se reanuda automáticamente; en Android tarda un poco en cortarse.
 - El comportamiento de las interrupciones de audio requiere pruebas adicionales.
 - La cobertura todavía necesita ampliarse a diferentes dispositivos, condiciones de red y tiempos de reproducción.
 

@@ -29,7 +29,7 @@ En tu Xiaomi 14T Pro la radio se detiene cuando abres videos de Facebook, YouTub
 - Con un audio de WhatsApp, el volumen de la radio baja solo para que se escuche el audio.
 
 ### Lo que no funciona (lo mismo que te pasa a ti)
-- Al abrir un video de YouTube, la radio se detiene y no vuelve a sonar sola. Pasó igual en Android y en iPhone.
+- Al ver un video de YouTube, la radio se corta y no vuelve a sonar sola. En mi Android tarda un poco en cortarse; en el iPhone se detuvo al abrir el video.
 - Para detener la radio por completo en iPhone hay que pausarla en el Centro de control o cerrar la pestaña.
 
 ## Lo que revisé por dentro (solo lectura, sin tocar nada)
