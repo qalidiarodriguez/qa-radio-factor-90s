@@ -27,3 +27,4 @@ Pantallas COMPLETAS (720×1600) de las capturas/video de la QA, verificadas visu
 | evidence-public/TC04-shorts-durante-radio-video.png | TC-04 | Fotograma del video: YouTube Shorts mientras la radio sonaba, 7:45 a.m. |
 | evidence-public/TC04-regreso-a-la-app-video.png | TC-04 | Fotograma del video al regresar a la app ("Let's Get Loud"), pantalla completa |
 Excluido del video: fotogramas de pantalla de inicio con fotos familiares; no se publican.
+| evidence/XIAOMI-20261225-jano.mp4 | TC-13 (Xiaomi del desarrollador) | Grabación de pantalla enviada por Jano el 25 dic 2026: abre la radio desde su ícono instalado en su Xiaomi 14T Pro, suena «Aquí» de La Ley, sale a la pantalla principal y entra a Facebook/Reels. Evidencia del desarrollador, privada, en la carpeta de Drive compartida con él. |
