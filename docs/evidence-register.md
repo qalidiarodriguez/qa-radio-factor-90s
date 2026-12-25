@@ -10,6 +10,8 @@ Contiene las 6 imágenes públicas con notificaciones tapadas y los 3 videos de 
 | evidence/auto-bloqueo-login-302.txt | AUTO-01 | curl: 302 a accounts.google.com | Automatización |
 | reports/playwright-results.json, reports/html/ | AUTO/HARNESS | Reporte de ejecución 19 dic 2026 | Playwright |
 | evidence/IPHONE-20261225-video-2.mp4 / -3.mp4 / -4.mp4 | IPHONE-01 | Grabaciones de pantalla iPhone 16 (Chrome), 25 dic 2026; un primer video sin abrir el enlace quedó excluido por indicación de quien probó | Video (Vic) |
+| evidence/AISTUDIO-20261225-1-vista-previa.pdf / -2-mediasession.pdf / -3-manifest.pdf / -4-boton-instalar.pdf | Inspección AI Studio | Capturas de la revisión en solo lectura de la app en AI Studio, 25 dic 2026, con la cuenta de la QA y su verificación; sin modificar nada | Capturas (Musa) |
+| evidence/AISTUDIO-20261225-grabacion-lidia.mp4 | Inspección AI Studio | Grabación de pantalla de la QA viendo la revisión junto a Musa, 25 dic 2026 | Video QA |
 **Pendiente:** evidencia específica TC-02; modelo/versión Android del teléfono QA; capturas AUTO (bloqueadas por login/red); evidencia en Xiaomi del desarrollador.
 
 **Nota de publicación (19 dic 2026):** las capturas y el video de evidencia se conservan localmente y no se publican en el repositorio por privacidad (contienen notificaciones personales y pantalla bloqueada). En el repo solo va la evidencia textual de automatización.
