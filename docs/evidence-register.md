@@ -1,4 +1,6 @@
 # Evidence Register
+**Carpeta de evidencia en Drive (privada, acceso solo con autorización de la QA):** https://drive.google.com/drive/folders/1yvZkT8BJaa7eqWpvRihrJjfl4GDR_aY3
+Contiene las 6 imágenes públicas con notificaciones tapadas y los 3 videos de la prueba en iPhone del 25 dic 2026.
 | Archivo | Caso | Descripción | Origen |
 |---|---|---|---|
 | evidence/TC01-app-en-vivo-0732.png | TC-01 | App En Vivo, "ITALO DISCO & HI-NRG", 7:32 a.m. | Captura QA |
