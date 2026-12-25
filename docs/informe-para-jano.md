@@ -67,9 +67,6 @@ Para ser honesta contigo, esto aún no lo probé y queda pendiente:
 ## Tu app anterior y Play Store
 Me contaste que tu app anterior, la de AppCreator24, sí sonaba de fondo, y que Play Store la rechazó. Eso calza con lo que observé: esa app era una app de verdad, con permiso de sonar en segundo plano, y por eso funcionaba. Como tu web ya está inaugurada y quieres renovar la app el próximo año, mi recomendación es que esa renovación sea una app con ese permiso desde el inicio, y revisar antes el motivo del rechazo de Play Store para que no te pase de nuevo.
 
-## Una duda frecuente: ¿esto es un APK?
-No. Lo que probé es tu radio como página web, la que hiciste en AI Studio. Un APK es el archivo instalable de una app de Android. Si envuelves la página web en un APK sin darle el permiso especial de sonar en segundo plano, pasa lo mismo que en la web: el teléfono la puede cortar. Por eso la recomendación no es solo «hacer un APK», sino hacer la app con ese permiso, como lo hace Spotify.
-
 ## Una pregunta para ti, Jano
 Cuando hiciste el APK, ¿le diste el permiso especial de sonar en segundo plano, o solo envolviste la página web? Eso nos ayuda a saber si el problema es el permiso que falta o si el teléfono lo está cortando igual aunque lo tenga.
 
